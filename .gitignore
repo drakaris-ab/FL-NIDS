@@ -1,0 +1,108 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# IDE and editors
+# =========================
+.vscode/
+.idea/
+*.sublime-workspace
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Dataset files
+# =========================
+data/raw/*
+data/processed/*
+data/client_splits/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/client_splits/.gitkeep
+
+# =========================
+# Model weights and checkpoints
+# =========================
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+*.h5
+*.keras
+checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Experiment tracking
+# =========================
+mlruns/
+mlartifacts/
+
+# =========================
+# Results (ignore generated outputs)
+# =========================
+results/plots/
+results/models/
+results/tmp/
+
+# =========================
+# Testing and coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Build and distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.bak
+*.swp
+data/raw/*
+data/processed/*
+data/client_splits/*
