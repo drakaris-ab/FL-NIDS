@@ -106,3 +106,15 @@ desktop.ini
 data/raw/*
 data/processed/*
 data/client_splits/*
+# Generated EDA outputs
+notebooks/eda_output/
+
+# Generated dataset analysis reports
+results/dataset_integrity_analysis/
+results/missing_value_analysis/
+# Generated EDA outputs
+notebooks/eda_output/
+
+# Generated dataset analysis reports
+results/dataset_integrity_analysis/
+results/missing_value_analysis/
